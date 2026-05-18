@@ -1,4 +1,4 @@
-¡Hola! Soy Enrique Martín | Full Stack Developer & Tech Consultant 🇵🇾
+# ¡Hola! Soy Enrique Martín | Full Stack Developer & Tech Consultant 🇵🇾
 
 Me dedico al desarrollo de interfaces modernas de alto rendimiento y a la creación de soluciones digitales orientadas a resultados de negocio bajo mi marca **Vantage Digital**.
 
@@ -7,7 +7,7 @@ Me dedico al desarrollo de interfaces modernas de alto rendimiento y a la creaci
 ## 🏋️‍♂️ Elite Performance Hub (SPA Premium)
 Una Landing Page High-End de alto impacto visual orientada a la conversión para servicios de entrenamiento personal premium.
 * **Stack Técnico:** React, Vite, TanStack Router, Framer Motion, Tailwind CSS, Vercel.
-* **Puntos Clave:** Estética 'Zero-Dots' ultra-limpia, animaciones cinemáticas fluidas, e inyección de SEO estructurado (JSON-LD en guaraníes) enfocado en búsquedas locales.
+* **Puntos Clave:** Estética 'Zero-Dots' ultra-limpia, animaciones cinemáticas fluidas, e inyección de SEO estructurado (JSON-LD en guaraníes) enfocado en búsquedas locales de Luque y Asunción.
 * **🌐 [Ver Proyecto en Vivo](https://elite-performance-hub-cyan.vercel.app)**
 
 ## 🍕 Caprichos de la Abuela (E-commerce Gastronómico)
@@ -24,5 +24,5 @@ Plataforma web a medida para la digitalización de menús y optimización de ped
 ---
 
 ### ⚡ Conéctate conmigo:
-* **LinkedIn:** [www.linkedin.com/in/enriqueflor]
+**LinkedIn:** [Enrique Martín Flor Rivarola](https://www.linkedin.com/in/enriqueflor)
 * **Agencia:** Vantage Digital
