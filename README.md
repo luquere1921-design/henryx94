@@ -19,7 +19,7 @@ Plataforma web a medida para la digitalización de menús y optimización de ped
 ---
 
 ### 🛠️ Tecnologías & Herramientas:
-`React` `Next.js` `TypeScript` `Tailwind CSS` `TanStack Router` `Vercel` `Git/GitHub`
+`React` `Next.js` `TypeScript` `Tailwind CSS` `TanStack Router` `Vercel` `Git/GitHub`  `SQL ORACLE`
 
 ---
 
